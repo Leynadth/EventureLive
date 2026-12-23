@@ -4,7 +4,10 @@ Eventure is a full-stack event discovery and management platform built as a two-
 
 [Live demo](https://eventurelive.pages.dev)
 
-The event list may take time to load and may show no events.
+The event list may take time to load.
+
+<img width="1904" height="836" alt="Eventure home page" src="https://github.com/user-attachments/assets/5c567d55-60d8-4a17-9a56-5cf683d6f7e2" />
+
 
 ## Highlights
 
